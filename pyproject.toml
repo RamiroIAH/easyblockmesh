@@ -1,0 +1,32 @@
+[project]
+name = "easyblockmesh"
+version = "0.1.0"
+description = "Easier blockMeshDict file generation."
+readme = "README.md"
+authors = [
+    { name = "Ramiro Alcoverde", email = "ramiroalcoverde722@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pytest>=9.2.0",
+    "scipy>=1.18.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests/"]
+
+[tool.ruff]
+line-length = 120
+indent-width = 2
+
+[tool.ruff.lint.pylint]
+max-args = 7
