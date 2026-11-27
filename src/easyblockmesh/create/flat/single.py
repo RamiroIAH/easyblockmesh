@@ -57,8 +57,8 @@ def block(hex_points: ArrayLike) -> FaceStack:
   A single hexahedral block.
   """
   pts = f.array_3d(hex_points, config.dtype_float).reshape(8,3)
-  bottom = face(pts[0,1,2,3])
-  top = face(pts[4,5,6,7])
+  bottom = face(pts[[0,1,2,3]])
+  top = face(pts[[4,5,6,7]])
   return FaceStack(
     bottom,
     top,

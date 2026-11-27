@@ -102,12 +102,11 @@ wheels = [
 
 [[package]]
 name = "easyblockmesh"
-version = "0.1.0"
+version = "0.1.1"
 source = { editable = "." }
 dependencies = [
     { name = "matplotlib" },
     { name = "numpy" },
-    { name = "pytest" },
     { name = "scipy" },
 ]
 
@@ -121,7 +120,6 @@ dev = [
 requires-dist = [
     { name = "matplotlib", specifier = ">=3.11.2" },
     { name = "numpy", specifier = ">=2.5.5" },
-    { name = "pytest", specifier = ">=9.2.0" },
     { name = "pytest", marker = "extra == 'dev'" },
     { name = "ruff", marker = "extra == 'dev'" },
     { name = "scipy", specifier = ">=1.18.1" },

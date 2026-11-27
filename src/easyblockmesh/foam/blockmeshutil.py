@@ -416,12 +416,12 @@ FoamFile
     return h_esi
   return h_org
 
-# TODO: Insert repo link
+
 def library_footer() -> str:
   footer = \
 """
 // * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
-// Generated with easyblockmesh.
+// Generated with easyblockmesh. https://github.com/RamiroIAH/easyblockmesh
 // * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
 """
   return footer

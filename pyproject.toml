@@ -1,6 +1,6 @@
 [project]
 name = "easyblockmesh"
-version = "0.1.0"
+version = "0.1.1"
 description = "Easier blockMeshDict file generation."
 readme = "README.md"
 authors = [
@@ -10,7 +10,6 @@ requires-python = ">=3.12"
 dependencies = [
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
-    "pytest>=9.2.0",
     "scipy>=1.18.1",
 ]
 

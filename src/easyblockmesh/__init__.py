@@ -10,6 +10,7 @@ from easyblockmesh.create.flat.uniformgrid import (
   curve_chain_grid,
 )
 from easyblockmesh.create.mesh import MeshEditor, MeshMeta
+from easyblockmesh.create.patterns import circular_pattern, rectangular_pattern
 from easyblockmesh.create.solids import extrude, loft, revolve, sweep
 from easyblockmesh.foam.blockmeshutil import (
   FoamDict,
@@ -84,6 +85,7 @@ __all__ = [
   "TranslateOp",
 
   "block",
+  "circular_pattern",
   "config",
   "curve_chain_grid",
   "edge_arc_length",
@@ -96,6 +98,7 @@ __all__ = [
   "plane_align",
   "plot_face_plane",
   "plot_face_stack",
+  "rectangular_pattern",
   "reflect",
   "revolve",
   "rotate",
